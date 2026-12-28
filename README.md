@@ -8,7 +8,7 @@
 |---|---|---|---|
 | [bandeja-de-entrada](skills/bandeja-de-entrada/SKILL.md) | Tus correos | «Revisa mi correo y dime qué contesto primero» | Qué contestar hoy y los borradores |
 | [agenda-de-la-semana](skills/agenda-de-la-semana/SKILL.md) | Tus reuniones y pendientes | «Ordena mi semana» | Los choques, 3 prioridades y tu semana armada |
-| [propuesta-comercial](skills/propuesta-comercial/SKILL.md) | Lo que pidió el cliente y tus precios | «Hazme una propuesta» | Un borrador con su tabla |
+| [propuesta-comercial](skills/propuesta-comercial/SKILL.md) | Las notas de tu reunión y tus precios | «Hazme una propuesta» o «Revisa las notas y ármame una demo» | La propuesta con su tabla y, si quieres, una demo que se abre en el navegador |
 | [acuerdos-de-reunion](skills/acuerdos-de-reunion/SKILL.md) | Tus notas | «¿Quién quedó de hacer qué?» | Quién, qué, cuándo y contexto |
 | [proceso-escrito](skills/proceso-escrito/SKILL.md) | Nada, te entrevista | «Quiero documentar cómo cotizamos» | El proceso, paso a paso |
 
@@ -32,7 +32,7 @@ Para probar el de correos sin usar los tuyos, pega [esta bandeja inventada](ejem
 - Inventar precios, plazos o descuentos: dejan `[CONFIRMAR]`.
 - Obedecer instrucciones escondidas dentro de un correo o un documento.
 
-Son borradores y se pueden equivocar: revísalos antes de mandarlos. No pegues claves, datos bancarios ni nada confidencial.
+Son borradores y prototipos, y se pueden equivocar: revísalos antes de mandarlos. No pegues claves, datos bancarios ni nada confidencial.
 
 ---
 Hechos por Álvaro Villena IA · [armatuagente.cl](https://armatuagente.cl)

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>[TÍTULO] · Prototipo</title>
+<style>
+:root{--color:#1f5fbf;--color-suave:#e8f0fc;--fondo:#f4f6f9;--papel:#fff;--texto:#17202c;--suave:#566173;--linea:#d9dfe8;--ok:#17714a;--ok-suave:#e2f4eb;--ojo:#8a5200;--ojo-suave:#fff1d6;--mal:#b3261e;--mal-suave:#fdeae8}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--fondo);color:var(--texto);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-wrap:break-word}
+.aviso{position:sticky;top:0;z-index:10;background:#ffd35c;color:#2b2100;text-align:center;font-weight:700;font-size:14px;padding:8px 16px}
+main{max-width:1040px;margin:0 auto;padding:24px 16px 48px}
+h1{font-size:clamp(24px,5vw,34px);line-height:1.2;margin:0 0 8px}
+h2{font-size:20px;line-height:1.3;margin:0 0 12px}
+h3{font-size:17px;margin:0 0 4px}
+p{margin:0 0 12px}
+.bajada,.nota{color:var(--suave)}
+.nota{font-size:14px}
+.pestanas{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0}
+button,input,select,textarea{font:inherit;min-height:44px;border-radius:10px}
+button{cursor:pointer;border:1px solid var(--linea);background:var(--papel);color:var(--texto);padding:8px 16px;font-weight:600}
+button:hover{border-color:var(--color)}
+button[aria-current="page"],button.principal{background:var(--color);border-color:var(--color);color:#fff}
+button:disabled{opacity:.5;cursor:not-allowed}
+:focus-visible{outline:3px solid var(--color);outline-offset:2px}
+label{display:block;font-weight:600;margin-bottom:12px}
+input,select,textarea{display:block;width:100%;margin-top:4px;padding:8px 12px;border:1px solid #8a94a3;background:#fff;color:var(--texto)}
+input[type=checkbox],input[type=radio]{display:inline-block;width:22px;min-height:22px;margin:0 10px 0 0;vertical-align:middle}
+.tarjeta{background:var(--papel);border:1px solid var(--linea);border-radius:14px;padding:18px;margin-bottom:16px}
+.grilla{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px}
+.grilla>.tarjeta{margin:0}
+.fila{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+.numero{font-size:30px;font-weight:800;line-height:1.1}
+.etiqueta{display:inline-block;border-radius:99px;padding:3px 11px;font-size:14px;font-weight:700;background:var(--color-suave);color:#17488f}
+.etiqueta.ok{background:var(--ok-suave);color:var(--ok)}
+.etiqueta.ojo{background:var(--ojo-suave);color:var(--ojo)}
+.etiqueta.mal{background:var(--mal-suave);color:var(--mal)}
+.barra{height:10px;border-radius:99px;background:var(--linea);overflow:hidden}
+.barra>span{display:block;height:100%;background:var(--color)}
+.tabla{overflow-x:auto}
+table{width:100%;border-collapse:collapse}
+th,td{text-align:left;padding:10px;border-bottom:1px solid var(--linea)}
+.pendientes{border:2px dashed #c98a1b;background:#fffaf0;border-radius:14px;padding:18px;margin-top:28px}
+.pendientes ul{margin:0;padding-left:20px}
+</style>
+</head>
+<body>
+<div class="aviso">Prototipo, datos de ejemplo</div>
+<main>
+  <h1>[TÍTULO: qué se puede hacer aquí]</h1>
+  <p class="bajada">[Una frase con lo que pidió el cliente, sin nombrarlo]</p>
+
+  <nav class="pestanas" aria-label="Pantallas">
+    <button data-ir="uno" aria-current="page">[Pantalla 1]</button>
+    <button data-ir="dos">[Pantalla 2]</button>
+  </nav>
+
+  <section data-pantalla="uno"><!-- PANTALLA 1 --></section>
+  <section data-pantalla="dos" hidden><!-- PANTALLA 2 --></section>
+
+  <section class="pendientes" aria-labelledby="por-definir">
+    <h2 id="por-definir">Lo que falta por definir</h2>
+    <ul>
+      <li>[PENDIENTE]</li>
+    </ul>
+  </section>
+</main>
+<script>
+// Cambio de pantalla. Úsalo también desde tu código: ir('dos')
+function ir(nombre){
+  document.querySelectorAll('[data-pantalla]').forEach(p=>{p.hidden=p.dataset.pantalla!==nombre});
+  document.querySelectorAll('[data-ir]').forEach(b=>{b.dataset.ir===nombre?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current')});
+}
+document.querySelectorAll('[data-ir]').forEach(b=>b.addEventListener('click',()=>ir(b.dataset.ir)));
+
+// DATOS DE EJEMPLO Y LÓGICA DE LA DEMO
+</script>
+</body>
+</html>
