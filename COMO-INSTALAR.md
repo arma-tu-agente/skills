@@ -48,7 +48,7 @@ mkdir -p ~/.claude/skills && unzip -o ~/Downloads/bandeja-de-entrada.zip -d ~/.c
 |---|---|---|
 | `bandeja-de-entrada` | Nada si tu correo está conectado. Si no, tus correos, con quién los manda y la fecha | La primera vez, «Ayúdame con mi bandeja de entrada». Después, donde guardaste tu hoja, «Revisa mi correo» |
 | `agenda-de-la-semana` | Tus reuniones y pendientes | «Ordena mi semana» |
-| `propuesta-comercial` | Las notas de tu reunión y tus precios | «Hazme una propuesta» o «Revisa las notas y ármame una demo de lo que pidió el cliente» |
+| `propuesta-comercial` | Las notas de tu reunión y tus precios | La primera vez, «Ayúdame con mis propuestas». Después, «Hazme una propuesta» o «Revisa las notas y ármame una demo de lo que pidió el cliente» |
 | `acuerdos-de-reunion` | Las notas de la reunión | «¿Quién quedó de hacer qué?» |
 | `proceso-escrito` | Nada, te va a entrevistar | «Quiero documentar cómo cotizamos» |
 

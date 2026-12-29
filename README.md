@@ -57,8 +57,10 @@ Hazlo desde un computador, en la app de Claude o en claude.ai. Son [5 pasos cort
 <img src="docs/marca/propuesta-comercial.png" width="100%" alt="Le das las notas de tu reunión y tus precios, y te entrega la propuesta y una demo">
 
 **Le das:** las notas de tu reunión y tus precios.<br>
-**Le pides:** «Hazme una propuesta» o «Revisa las notas y ármame una demo»<br>
+**Le pides:** «Ayúdame con mis propuestas». Después, «Hazme una propuesta» o «Revisa las notas y ármame una demo»<br>
 **Te entrega:** la propuesta con su tabla y, si quieres, una demo que se abre en el navegador.
+
+**La primera vez te guía, de a una pregunta:** guarda tus precios, copia el formato de una propuesta que te aceptaron y lo prueba con un trabajo que ya cotizaste. Si falta un precio, no lo inventa: lo deja por definir.
 
 <a href="https://github.com/arma-tu-agente/skills/raw/main/descargas/propuesta-comercial.zip"><img src="docs/marca/boton-descargar.png" width="200" alt="Descargar propuesta-comercial"></a>
 
