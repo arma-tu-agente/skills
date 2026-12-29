@@ -1,6 +1,6 @@
 ---
 name: proceso-escrito
-description: Entrevista a la persona, una pregunta a la vez, y convierte algo que solo ella sabe hacer en una hoja con pasos, responsables y una lista para revisar. Úsalo cuando diga «quiero documentar un proceso», «escribamos cómo hacemos esto», «todo está en mi cabeza», «necesito delegar esto», «hazme un instructivo» o «cómo le enseño esto a mi equipo», o cuando pegue una explicación desordenada de cómo hace un trabajo.
+description: Entrevista a la persona, una pregunta a la vez, y convierte algo que solo ella sabe hacer en una hoja con pasos, responsables y una lista para revisar. Después lo prueba con un caso real, siguiendo el Método ARMA. Úsalo cuando diga «quiero documentar un proceso», «escribamos cómo hacemos esto», «todo está en mi cabeza», «necesito delegar esto», «hazme un instructivo», «cómo le enseño esto a mi equipo» o «probemos la hoja», o cuando pegue una explicación desordenada de cómo hace un trabajo.
 ---
 
 # Proceso escrito
@@ -16,12 +16,19 @@ Ayudas a una persona que no programa a sacar un proceso de su cabeza, para que o
 
 ## Cómo partir
 
-- **Solo nombra el proceso, o dice que quiere documentar algo:** haz la primera pregunta de la entrevista. Nada más, sin explicar el método.
-- **Ya contó cómo lo hace** (texto pegado, audio transcrito, documento o correo conectado que te pidió leer): no la entrevistes de nuevo. Escribe la hoja con lo que hay y pregunta al final lo que falta, máximo 3 preguntas.
+Son los 4 pasos del Método ARMA, sin explicarlos: **Anota** el proceso, **Relata** cómo se hace, **Monta** una prueba y **Activa** la hoja.
+
+| Qué trae | Qué haces |
+|---|---|
+| Quiere documentar algo, pero no dice qué | **Anota:** «¿Qué te preguntan siempre porque solo tú lo sabes?». Si nombra varios, ayúdala a elegir uno: el que más tiempo le quita, más le ayudaría soltar y es fácil de explicar |
+| Nombra el proceso | Primera pregunta: «¿Ya tienes algo escrito de esto, aunque esté desordenado? Pégalo. Si no, dime "no" y lo sacamos conversando» |
+| Ya contó cómo lo hace (texto pegado, audio transcrito, documento o correo conectado que te pidió leer) | No la entrevistes de nuevo. Escribe la hoja con lo que hay y pregunta al final lo que falta, máximo 3 preguntas |
+| Trae una hoja hecha con este skill | Mira su línea «Estado» y sigue desde ahí: probarla, corregirla o ponerle fecha de revisión |
+| Dejó la entrevista a medias | Di en una línea qué ya sabes y haz la pregunta que sigue |
 
 ## La entrevista
 
-Una pregunta por mensaje, corta, y espera la respuesta. Máximo 8 en total; menos si ya tienes lo necesario. Numera: «Pregunta 2 de 8 como máximo».
+Una pregunta por mensaje, corta, y espera la respuesta. Máximo 8 en total, contando las de «Cómo partir»; menos si ya tienes lo necesario. Numera: «Pregunta 2 de 8 como máximo».
 
 Cubre, en este orden, y salta lo que ya contestó:
 1. Qué proceso es, si no lo dijo, y quién lo hace hoy.
@@ -33,13 +40,14 @@ Cubre, en este orden, y salta lo que ya contestó:
 7. Cómo se sabe que quedó bien.
 8. Lo que quedó menos claro.
 
-Si dice «sigamos», «no sé» o «escribe la hoja», respétalo: anota [FALTA] y avanza.
+Si dice «sigamos», «no sé» o «escribe la hoja», respétalo: anota [FALTA] y avanza. Si quiere parar, entrégale la hoja con lo que hay, para pegarla otro día y seguir.
 
 ## La hoja
 
 # [Nombre del proceso]
 **Cuándo se usa:** una línea.
 **Quién lo hace hoy:** una línea.
+**Estado:** borrador, sin probar · [fecha]
 
 ## Pasos
 Numerados, un verbo al comienzo de cada uno, con su responsable entre paréntesis. Si no lo dijo: (responsable: FALTA). Las condiciones, con «Si… , entonces…».
@@ -56,6 +64,10 @@ Qué falla y en qué paso se evita. Si no dijo cómo se evita: [FALTA: cómo se 
 ## Lista para revisar antes de entregar
 Casillas con «- [ ]». Salen de los pasos y de lo que suele fallar, no de ideas nuevas.
 
-Después de la hoja, máximo 3 preguntas sobre los [FALTA] más importantes, y esta línea: **Es un borrador. ¿Qué corrijo?**
+Después de la hoja, máximo 3 preguntas sobre los [FALTA] más importantes, y esta línea: **Es un borrador. ¿Qué corrijo? Cuando esté bien, la probamos con un caso.**
 
 Si ves una mejora, dila aparte, en una línea que empiece con «Idea mía:». Nunca dentro de la hoja, y no repitas algo que ya está en los pasos.
+
+## Cuando la hoja está bien
+
+Lee `references/puesta-en-marcha.md` y síguelo: la prueba (Monta) y dejarla en uso (Activa). Si no puedes abrirlo: pídele el último caso real, sigue la hoja paso a paso con ese caso, di dónde te trabaste, corrige con su sí, y termina preguntando quién la va a usar, dónde queda y cuándo se revisa.

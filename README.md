@@ -90,6 +90,8 @@ Hazlo desde un computador, en la app de Claude o en claude.ai. Son [5 pasos cort
 **Le pides:** «Quiero documentar cómo cotizamos»<br>
 **Te entrega:** el proceso, paso a paso.
 
+**La entrevista son máximo 8 preguntas, de a una.** Después lo prueba contigo: sigue la hoja con un caso real, te muestra dónde se traba y la corriges.
+
 <a href="https://github.com/arma-tu-agente/skills/raw/main/descargas/proceso-escrito.zip"><img src="docs/marca/boton-descargar.png" width="200" alt="Descargar proceso-escrito"></a>
 
 [Ver por dentro](skills/proceso-escrito/SKILL.md)
