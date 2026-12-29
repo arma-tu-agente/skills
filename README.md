@@ -76,6 +76,8 @@ Hazlo desde un computador, en la app de Claude o en claude.ai. Son [5 pasos cort
 **Le pides:** «¿Quién quedó de hacer qué?»<br>
 **Te entrega:** quién, qué, cuándo y contexto.
 
+**La primera vez, escríbele «Ayúdame con los acuerdos de mis reuniones»:** son 3 preguntas y una prueba con las notas de una reunión que ya pasó. Si falta quién o cuándo, no lo adivina: escribe FALTA.
+
 <a href="https://github.com/arma-tu-agente/skills/raw/main/descargas/acuerdos-de-reunion.zip"><img src="docs/marca/boton-descargar.png" width="200" alt="Descargar acuerdos-de-reunion"></a>
 
 [Ver por dentro](skills/acuerdos-de-reunion/SKILL.md)
