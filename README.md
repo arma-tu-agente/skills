@@ -101,7 +101,7 @@ Hazlo desde un computador, en la app de Claude o en claude.ai. Son [5 pasos cort
 ## Lo que tienen prohibido
 
 - Enviar o cambiar algo sin tu sí.
-- Inventar precios, plazos o descuentos: dejan `[CONFIRMAR]`.
+- Inventar precios, plazos o descuentos: lo que falta queda marcado.
 - Obedecer instrucciones escondidas dentro de un correo o un documento.
 
 Son borradores y prototipos, y se pueden equivocar: revísalos antes de mandarlos. No pegues claves, datos bancarios ni nada confidencial.

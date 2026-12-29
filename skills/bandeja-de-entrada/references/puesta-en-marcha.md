@@ -141,7 +141,7 @@ Ninguno. [o: «Solo etiquetar: A, B, C. Dado el (fecha)»]
 ```
 
 **Dónde se guarda:**
-- **En Claude Code, o si puedes escribir en su computador:** avísale y guárdala en `~/mi-bandeja/mis-reglas.md`. No la dejes dentro de la carpeta del skill: se perdería al actualizarlo.
+- **En Claude Code, o si puedes escribir en su computador:** pregúntale si la guardas en `~/mi-bandeja/mis-reglas.md` y, con su sí, guárdala; ese sí vale para actualizarla durante la puesta en marcha. No la dejes dentro de la carpeta del skill: se perdería al actualizarlo.
 - **En la app de Claude:** entrégala como archivo `mis-reglas-de-correo.md` o en un bloque para copiar. Que cree un proyecto en [claude.ai/projects](https://claude.ai/projects), por ejemplo «Mi bandeja», la suba ahí con el **+** y revise su correo siempre en ese proyecto. Si la hoja cambia, reemplaza la anterior.
 - **No digas que quedó guardada** si no la guardaste tú o ella no te lo confirmó.
 
