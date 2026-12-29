@@ -30,9 +30,11 @@ Hazlo desde un computador, en la app de Claude o en claude.ai. Son [5 pasos cort
 
 <img src="docs/marca/bandeja-de-entrada.png" width="100%" alt="Le das tus correos y te dice qué contestar hoy">
 
-**Le das:** tus correos, conectados o pegados.<br>
-**Le pides:** «Revisa mi correo y dime qué contesto primero»<br>
-**Te entrega:** qué contestar hoy y los borradores.
+**Le das:** tu correo conectado, o tus correos pegados.<br>
+**Le pides:** «Ayúdame con mi bandeja de entrada»<br>
+**Te entrega:** qué contestar hoy y los borradores, según tus categorías.
+
+**La primera vez te guía, de a una pregunta:** ve si tu correo está conectado, arma tus categorías, lo prueba con 5 correos y lo deja andando. Para que parta solo necesitas un plan pagado de Claude. Enviar, siempre lo decides tú.
 
 <a href="https://github.com/arma-tu-agente/skills/raw/main/descargas/bandeja-de-entrada.zip"><img src="docs/marca/boton-descargar.png" width="200" alt="Descargar bandeja-de-entrada"></a>
 
