@@ -47,7 +47,7 @@ mkdir -p ~/.claude/skills && unzip -o ~/Downloads/bandeja-de-entrada.zip -d ~/.c
 | Skill | Pega esto | Y escribe |
 |---|---|---|
 | `bandeja-de-entrada` | Nada si tu correo está conectado. Si no, tus correos, con quién los manda y la fecha | La primera vez, «Ayúdame con mi bandeja de entrada». Después, donde guardaste tu hoja, «Revisa mi correo» |
-| `agenda-de-la-semana` | Tus reuniones y pendientes | «Ordena mi semana» |
+| `agenda-de-la-semana` | Tus pendientes. Si tu calendario no está conectado, también tus reuniones | La primera vez, «Ayúdame con mi agenda». Después, «Ordena mi semana» |
 | `propuesta-comercial` | Las notas de tu reunión y tus precios | La primera vez, «Ayúdame con mis propuestas». Después, «Hazme una propuesta» o «Revisa las notas y ármame una demo de lo que pidió el cliente» |
 | `acuerdos-de-reunion` | Las notas de la reunión | «¿Quién quedó de hacer qué?» |
 | `proceso-escrito` | Nada, te va a entrevistar | «Quiero documentar cómo cotizamos» |
@@ -57,4 +57,4 @@ mkdir -p ~/.claude/skills && unzip -o ~/Downloads/bandeja-de-entrada.zip -d ~/.c
 **Antes de pegar algo:** saca claves, datos bancarios y lo que sea confidencial.
 
 ---
-Fuentes oficiales, revisadas el 29-dic-2026 (las pantallas pueden cambiar): [Use skills in Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude) · [Create custom skills](https://claude.com/docs/skills/how-to) · [Skills en Claude Code](https://code.claude.com/docs/en/skills) · [Gmail](https://claude.com/docs/connectors/google/gmail) · [Tareas programadas](https://claude.com/docs/cowork/scheduled-tasks) · [Artifacts](https://support.claude.com/en/articles/9487310-what-are-artifacts-and-how-do-i-use-them). Los nombres de los botones están en inglés, como en esas páginas.
+Fuentes oficiales, revisadas el 29-dic-2026 (las pantallas pueden cambiar): [Use skills in Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude) · [Create custom skills](https://claude.com/docs/skills/how-to) · [Skills en Claude Code](https://code.claude.com/docs/en/skills) · [Gmail](https://claude.com/docs/connectors/google/gmail) · [Google Calendar](https://claude.com/docs/connectors/google/calendar) · [Tareas programadas](https://claude.com/docs/cowork/scheduled-tasks) · [Artifacts](https://support.claude.com/en/articles/9487310-what-are-artifacts-and-how-do-i-use-them). Los nombres de los botones están en inglés, como en esas páginas.

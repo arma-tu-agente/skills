@@ -45,8 +45,10 @@ Hazlo desde un computador, en la app de Claude o en claude.ai. Son [5 pasos cort
 <img src="docs/marca/agenda-de-la-semana.png" width="100%" alt="Le das tus reuniones y pendientes y te arma la semana">
 
 **Le das:** tu calendario conectado, o tus reuniones y pendientes.<br>
-**Le pides:** «Ordena mi semana»<br>
+**Le pides:** «Ayúdame con mi agenda». Después, «Ordena mi semana»<br>
 **Te entrega:** los choques, 3 prioridades y tu semana armada.
+
+**La primera vez te guía, de a una pregunta:** ve si tu calendario está conectado, guarda tu horario y lo que no se mueve nunca, y lo prueba con tu semana pasada. Con un plan pagado de Claude, el resumen puede partir solo cada semana. Mover una reunión siempre espera tu sí.
 
 <a href="https://github.com/arma-tu-agente/skills/raw/main/descargas/agenda-de-la-semana.zip"><img src="docs/marca/boton-descargar.png" width="200" alt="Descargar agenda-de-la-semana"></a>
 
