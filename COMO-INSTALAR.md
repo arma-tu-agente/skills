@@ -1,6 +1,6 @@
 # Cómo instalar un skill
 
-**Un skill es una hoja de instrucciones que tu agente guarda y usa solo cuando le toca, para que no tengas que explicarle todo de nuevo.**
+**Un skill es una hoja de instrucciones que tu agente guarda y usa solo cuando le toca.**
 
 No necesitas programar. Hazlo desde un computador, en la app de Claude o en claude.ai.
 

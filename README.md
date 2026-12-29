@@ -1,6 +1,8 @@
 <a href="https://villelab.com/arma-tu-agente/skills"><img src="docs/marca/banner.png" width="100%" alt="Skills de Arma tu Agente. Sácate pega de encima, sin programar."></a>
 
-**Un skill es una hoja de instrucciones que tu agente guarda y usa cuando le toca.** No tienes que explicarle todo de nuevo cada vez. ¡Son 5, en español y sin costo!
+¿Qué pega repetida te sacarías de encima hoy?
+
+**Un skill es una hoja de instrucciones que tu agente guarda y usa cuando le toca.** Lo instalas una vez y se lo pides con una frase. ¡Son 5, en español y sin costo!
 
 <p align="center">
   <a href="#elige-tu-skill"><img src="docs/marca/boton-elegir.png" width="270" alt="Elegir mi skill"></a>
@@ -13,13 +15,22 @@
 
 Hazlo desde un computador, en la app de Claude o en claude.ai. Son [5 pasos cortos](COMO-INSTALAR.md).
 
+## La primera vez
+
+<img src="docs/marca/primera-vez.png" width="100%" alt="Método ARMA: Anota, Relata, Monta, Activa">
+
+1. **Anota** la tarea que más te quita tiempo.
+2. **Relata** a tu agente cómo la haces hoy.
+3. **Monta** una prueba con un caso y revisa el borrador.
+4. **Activa:** úsalo con lo tuyo. Tú das el sí.
+
 ## Elige tu skill
 
-### Bandeja de entrada
+### Administra tu bandeja de entrada
 
-<img src="docs/marca/bandeja-de-entrada.png" width="100%" alt="Le pegas tus correos y te dice qué contestar hoy">
+<img src="docs/marca/bandeja-de-entrada.png" width="100%" alt="Le das tus correos y te dice qué contestar hoy">
 
-**Le pegas:** tus correos.<br>
+**Le das:** tus correos, conectados o pegados.<br>
 **Le pides:** «Revisa mi correo y dime qué contesto primero»<br>
 **Te entrega:** qué contestar hoy y los borradores.
 
@@ -27,11 +38,11 @@ Hazlo desde un computador, en la app de Claude o en claude.ai. Son [5 pasos cort
 
 [Ver por dentro](skills/bandeja-de-entrada/SKILL.md) · [Probar con correos inventados](ejemplo/bandeja-de-ejemplo.txt)
 
-### Agenda de la semana
+### Ordena tu semana
 
-<img src="docs/marca/agenda-de-la-semana.png" width="100%" alt="Le pegas tus reuniones y pendientes y te arma la semana">
+<img src="docs/marca/agenda-de-la-semana.png" width="100%" alt="Le das tus reuniones y pendientes y te arma la semana">
 
-**Le pegas:** tus reuniones y pendientes.<br>
+**Le das:** tu calendario conectado, o tus reuniones y pendientes.<br>
 **Le pides:** «Ordena mi semana»<br>
 **Te entrega:** los choques, 3 prioridades y tu semana armada.
 
@@ -39,11 +50,11 @@ Hazlo desde un computador, en la app de Claude o en claude.ai. Son [5 pasos cort
 
 [Ver por dentro](skills/agenda-de-la-semana/SKILL.md)
 
-### Propuesta comercial
+### Diseña propuestas que la rompen
 
-<img src="docs/marca/propuesta-comercial.png" width="100%" alt="Le pegas las notas de tu reunión y tus precios, y te entrega la propuesta y una demo">
+<img src="docs/marca/propuesta-comercial.png" width="100%" alt="Le das las notas de tu reunión y tus precios, y te entrega la propuesta y una demo">
 
-**Le pegas:** las notas de tu reunión y tus precios.<br>
+**Le das:** las notas de tu reunión y tus precios.<br>
 **Le pides:** «Hazme una propuesta» o «Revisa las notas y ármame una demo»<br>
 **Te entrega:** la propuesta con su tabla y, si quieres, una demo que se abre en el navegador.
 
@@ -51,11 +62,11 @@ Hazlo desde un computador, en la app de Claude o en claude.ai. Son [5 pasos cort
 
 [Ver por dentro](skills/propuesta-comercial/SKILL.md)
 
-### Acuerdos de reunión
+### Sal de la reunión con los acuerdos claros
 
-<img src="docs/marca/acuerdos-de-reunion.png" width="100%" alt="Le pegas las notas de la reunión y te dice quién hace qué">
+<img src="docs/marca/acuerdos-de-reunion.png" width="100%" alt="Le das las notas de la reunión y te dice quién hace qué">
 
-**Le pegas:** tus notas.<br>
+**Le das:** tus notas.<br>
 **Le pides:** «¿Quién quedó de hacer qué?»<br>
 **Te entrega:** quién, qué, cuándo y contexto.
 
@@ -63,11 +74,11 @@ Hazlo desde un computador, en la app de Claude o en claude.ai. Son [5 pasos cort
 
 [Ver por dentro](skills/acuerdos-de-reunion/SKILL.md)
 
-### Proceso escrito
+### Deja tu proceso por escrito
 
-<img src="docs/marca/proceso-escrito.png" width="100%" alt="No le pegas nada: te entrevista y deja tu proceso escrito, paso a paso">
+<img src="docs/marca/proceso-escrito.png" width="100%" alt="Te entrevista y deja tu proceso escrito, paso a paso">
 
-**Le pegas:** nada, te entrevista.<br>
+**Le das:** nada, te entrevista. Si ya lo contaste en un texto, parte de ahí.<br>
 **Le pides:** «Quiero documentar cómo cotizamos»<br>
 **Te entrega:** el proceso, paso a paso.
 
@@ -75,7 +86,9 @@ Hazlo desde un computador, en la app de Claude o en claude.ai. Son [5 pasos cort
 
 [Ver por dentro](skills/proceso-escrito/SKILL.md)
 
-## Lo que nunca hacen
+[Ver todas las descargas](descargas)
+
+## Lo que tienen prohibido
 
 - Enviar o cambiar algo sin tu sí.
 - Inventar precios, plazos o descuentos: dejan `[CONFIRMAR]`.
@@ -98,9 +111,9 @@ Ese segundo comando reemplaza los skills tuyos que se llamen igual.
 ## Sigue armando tu agente
 
 <p align="center">
-  <a href="https://github.com/arma-tu-agente/mi-agente"><img src="docs/marca/ver-mi-agente.png" width="49%" alt="Mi-Agente: tu pega, explicada a la IA"></a>
-  <a href="https://github.com/arma-tu-agente/agent-ui"><img src="docs/marca/ver-agent-ui.png" width="49%" alt="Agent UI: conversa con tu agente"></a>
-  <a href="https://github.com/arma-tu-agente/mi-oficina"><img src="docs/marca/ver-mi-oficina.png" width="49%" alt="Mi Oficina: tu equipo en un solo lugar"></a>
+  <a href="https://github.com/arma-tu-agente/mi-agente"><img src="docs/marca/ver-mi-agente.png" width="49%" alt="Mi-Agente: sabe cómo trabajas"></a>
+  <a href="https://github.com/arma-tu-agente/agent-ui"><img src="docs/marca/ver-agent-ui.png" width="49%" alt="Agent UI: conversa con él"></a>
+  <a href="https://github.com/arma-tu-agente/mi-oficina"><img src="docs/marca/ver-mi-oficina.png" width="49%" alt="Mi Oficina: todo tu equipo"></a>
   <a href="https://github.com/arma-tu-agente/marketing-skills-arma-tu-agente"><img src="docs/marca/ver-marketing.png" width="49%" alt="Marketing: qué arreglar primero"></a>
 </p>
 
