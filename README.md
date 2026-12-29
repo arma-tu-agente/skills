@@ -68,19 +68,19 @@ Hazlo desde un computador, en la app de Claude o en claude.ai. Son [5 pasos cort
 
 [Ver por dentro](skills/propuesta-comercial/SKILL.md)
 
-### Sal de la reunión con los acuerdos claros
+### Lleva un copiloto a tus reuniones
 
-<img src="docs/marca/acuerdos-de-reunion.png" width="100%" alt="Le das las notas de la reunión y te dice quién hace qué">
+<img src="docs/marca/acuerdos-de-reunion.png" width="100%" alt="Le das la reunión y te dice quién hace qué">
 
-**Le das:** tus notas.<br>
-**Le pides:** «¿Quién quedó de hacer qué?»<br>
-**Te entrega:** quién, qué, cuándo y contexto.
+**Le das:** tus notas o una transcripción. Para prepararte, tu calendario y tu correo conectados, o lo que tengas pegado.<br>
+**Le pides:** «Ayúdame con mis reuniones». Después, «Prepárame la reunión con…» o «Hazme la minuta»<br>
+**Te entrega:** antes, una página para llegar preparado. Después, la minuta con acuerdos, responsables y fechas, y el correo de seguimiento en borrador.
 
-**La primera vez, escríbele «Ayúdame con los acuerdos de mis reuniones»:** son 3 preguntas y una prueba con las notas de una reunión que ya pasó. Si falta quién o cuándo, no lo adivina: escribe FALTA.
+**La primera vez te guía, de a una pregunta,** y lo prueba con una reunión que ya pasó. No graba: si vas a transcribir, primero avísales a todos y pide su permiso. Si falta quién o cuándo, no lo adivina: queda «por confirmar».
 
 <a href="https://github.com/arma-tu-agente/skills/raw/main/descargas/acuerdos-de-reunion.zip"><img src="docs/marca/boton-descargar.png" width="200" alt="Descargar acuerdos-de-reunion"></a>
 
-[Ver por dentro](skills/acuerdos-de-reunion/SKILL.md)
+[Ver por dentro](skills/acuerdos-de-reunion/SKILL.md) · [Probar con una reunión inventada](ejemplo/reunion-de-ejemplo.txt)
 
 ### Deja tu proceso por escrito
 
